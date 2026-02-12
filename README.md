@@ -1,2 +1,0 @@
-# obituary-test
-obituary-test
